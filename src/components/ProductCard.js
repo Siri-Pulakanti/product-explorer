@@ -22,7 +22,7 @@ function ProductCard({ product }) {
 }
 
 const styles = {
-  card: { border: "1px solid #ccc", padding: "10px", borderRadius: "5px" },
+  card: { border: "1px solid blue", padding: "10px", borderRadius: "5px" },
   image: { width: "100%", height: "150px", objectFit: "cover" },
   actions: {
     display: "flex",
